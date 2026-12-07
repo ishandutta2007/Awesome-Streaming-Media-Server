@@ -1,0 +1,187 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f0f1a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16213e;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff6b6b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffd93d;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#ff6b6b;stop-opacity:0.6" />
+    </linearGradient>
+    
+    <!-- Animated wave paths -->
+    <path id="wavePath1" d="M0,150 Q300,50 600,150 T1200,150" fill="none" stroke="url(#accentGradient)" stroke-width="2" opacity="0.4">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" 
+        values="M0,150 Q300,50 600,150 T1200,150; M0,150 Q300,200 600,150 T1200,150; M0,150 Q300,50 600,150 T1200,150" />
+    </path>
+    
+    <path id="wavePath2" d="M0,180 Q300,280 600,180 T1200,180" fill="none" stroke="#00d4ff" stroke-width="1.5" opacity="0.3">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite" 
+        values="M0,180 Q300,280 600,180 T1200,180; M0,180 Q300,100 600,180 T1200,180; M0,180 Q300,280 600,180 T1200,180" />
+    </path>
+    
+    <path id="wavePath3" d="M0,120 Q300,20 600,120 T1200,120" fill="none" stroke="#ff6b6b" stroke-width="1" opacity="0.25">
+      <animate attributeName="d" dur="12s" repeatCount="indefinite" 
+        values="M0,120 Q300,20 600,120 T1200,120; M0,120 Q300,200 600,120 T1200,120; M0,120 Q300,20 600,120 T1200,120" />
+    </path>
+    
+    <!-- Particle system -->
+    <g id="particles">
+      <circle cx="100" cy="80" r="2" fill="#00d4ff" opacity="0.6">
+        <animate attributeName="cy" dur="6s" repeatCount="indefinite" values="80;20;80" />
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0.6;0;0.6" />
+      </circle>
+      <circle cx="200" cy="250" r="1.5" fill="#ff6b6b" opacity="0.5">
+        <animate attributeName="cy" dur="7s" repeatCount="indefinite" values="250;280;250" />
+        <animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0.5;0;0.5" />
+      </circle>
+      <circle cx="350" cy="60" r="2.5" fill="#ffd93d" opacity="0.4">
+        <animate attributeName="cy" dur="5s" repeatCount="indefinite" values="60;30;60" />
+        <animate attributeName="opacity" dur="5s" repeatCount="indefinite" values="0.4;0;0.4" />
+      </circle>
+      <circle cx="500" cy="270" r="1.5" fill="#00d4ff" opacity="0.5">
+        <animate attributeName="cy" dur="8s" repeatCount="indefinite" values="270;240;270" />
+        <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0.5;0;0.5" />
+      </circle>
+      <circle cx="650" cy="40" r="2" fill="#ff6b6b" opacity="0.4">
+        <animate attributeName="cy" dur="6.5s" repeatCount="indefinite" values="40;70;40" />
+        <animate attributeName="opacity" dur="6.5s" repeatCount="indefinite" values="0.4;0;0.4" />
+      </circle>
+      <circle cx="800" cy="260" r="2.5" fill="#ffd93d" opacity="0.35">
+        <animate attributeName="cy" dur="7.5s" repeatCount="indefinite" values="260;230;260" />
+        <animate attributeName="opacity" dur="7.5s" repeatCount="indefinite" values="0.35;0;0.35" />
+      </circle>
+      <circle cx="950" cy="70" r="1.5" fill="#00d4ff" opacity="0.5">
+        <animate attributeName="cy" dur="5.5s" repeatCount="indefinite" values="70;100;70" />
+        <animate attributeName="opacity" dur="5.5s" repeatCount="indefinite" values="0.5;0;0.5" />
+      </circle>
+      <circle cx="1100" cy="240" r="2" fill="#ff6b6b" opacity="0.4">
+        <animate attributeName="cy" dur="6.8s" repeatCount="indefinite" values="240;210;240" />
+        <animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" values="0.4;0;0.4" />
+      </circle>
+    </g>
+    
+    <!-- Flowing data stream lines -->
+    <g id="dataStreams">
+      <line x1="50" y1="200" x2="200" y2="200" stroke="#00d4ff" stroke-width="1" stroke-dasharray="10,5" opacity="0.3">
+        <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="50;-50;50" />
+        <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="200;100;200" />
+      </line>
+      <line x1="300" y1="230" x2="450" y2="230" stroke="#ff6b6b" stroke-width="1" stroke-dasharray="8,4" opacity="0.3">
+        <animate attributeName="x1" dur="5s" repeatCount="indefinite" values="300;200;300" />
+        <animate attributeName="x2" dur="5s" repeatCount="indefinite" values="450;350;450" />
+      </line>
+      <line x1="600" y1="180" x2="750" y2="180" stroke="#ffd93d" stroke-width="1" stroke-dasharray="12,6" opacity="0.3">
+        <animate attributeName="x1" dur="3.5s" repeatCount="indefinite" values="600;500;600" />
+        <animate attributeName="x2" dur="3.5s" repeatCount="indefinite" values="750;650;750" />
+      </line>
+      <line x1="900" y1="260" x2="1050" y2="260" stroke="#00d4ff" stroke-width="1" stroke-dasharray="10,5" opacity="0.3">
+        <animate attributeName="x1" dur="4.5s" repeatCount="indefinite" values="900;800;900" />
+        <animate attributeName="x2" dur="4.5s" repeatCount="indefinite" values="1050;950;1050" />
+      </line>
+    </g>
+    
+    <!-- Pulsing rings -->
+    <g id="pulseRings">
+      <circle cx="150" cy="150" r="10" fill="none" stroke="#00d4ff" stroke-width="1.5" opacity="0.4">
+        <animate attributeName="r" dur="3s" repeatCount="indefinite" values="10;40;10" />
+        <animate attributeName="opacity" dur="3s" repeatCount="indefinite" values="0.4;0;0.4" />
+      </circle>
+      <circle cx="450" cy="180" r="15" fill="none" stroke="#ff6b6b" stroke-width="1" opacity="0.3">
+        <animate attributeName="r" dur="4s" repeatCount="indefinite" values="15;50;15" />
+        <animate attributeName="opacity" dur="4s" repeatCount="indefinite" values="0.3;0;0.3" />
+      </circle>
+      <circle cx="750" cy="120" r="12" fill="none" stroke="#ffd93d" stroke-width="1.5" opacity="0.35">
+        <animate attributeName="r" dur="3.5s" repeatCount="indefinite" values="12;45;12" />
+        <animate attributeName="opacity" dur="3.5s" repeatCount="indefinite" values="0.35;0;0.35" />
+      </circle>
+      <circle cx="1050" cy="170" r="10" fill="none" stroke="#00d4ff" stroke-width="1" opacity="0.3">
+        <animate attributeName="r" dur="4.2s" repeatCount="indefinite" values="10;40;10" />
+        <animate attributeName="opacity" dur="4.2s" repeatCount="indefinite" values="0.3;0;0.3" />
+      </circle>
+    </g>
+    
+    <!-- Glow filter for text -->
+    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    
+    <!-- Subtitle glow -->
+    <filter id="subGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)" />
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.02)" stroke-width="0.5" />
+  </pattern>
+  <rect width="1200" height="300" fill="url(#grid)" />
+  
+  <!-- Animated background elements (behind text) -->
+  <use href="#wavePath1" />
+  <use href="#wavePath2" />
+  <use href="#wavePath3" />
+  <use href="#particles" />
+  <use href="#dataStreams" />
+  <use href="#pulseRings" />
+  
+  <!-- Decorative corner accents -->
+  <g opacity="0.15">
+    <path d="M0,0 L80,0 M0,0 L0,80" stroke="#00d4ff" stroke-width="3" fill="none" stroke-linecap="round" />
+    <path d="M1120,0 L1200,0 M1200,0 L1200,80" stroke="#ff6b6b" stroke-width="3" fill="none" stroke-linecap="round" />
+    <path d="M0,220 L0,300 M0,300 L80,300" stroke="#ffd93d" stroke-width="3" fill="none" stroke-linecap="round" />
+    <path d="M1120,300 L1200,300 M1200,220 L1200,300" stroke="#00d4ff" stroke-width="3" fill="none" stroke-linecap="round" />
+  </g>
+  
+  <!-- Center decorative divider lines -->
+  <g opacity="0.2">
+    <line x1="550" y1="80" x2="650" y2="80" stroke="#00d4ff" stroke-width="1" stroke-dasharray="5,5" />
+    <line x1="550" y1="220" x2="650" y2="220" stroke="#ff6b6b" stroke-width="1" stroke-dasharray="5,5" />
+  </g>
+  
+  <!-- MAIN TITLE - Foreground, always visible -->
+  <text x="600" y="135" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" 
+        font-size="52" font-weight="800" fill="url(#textGradient)" filter="url(#textGlow)" 
+        letter-spacing="-1.5px" dominant-baseline="middle">
+    Awesome Streaming Media Server
+  </text>
+  
+  <!-- SUBTITLE - Foreground, always visible -->
+  <text x="600" y="190" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" 
+        font-size="20" font-weight="400" fill="rgba(255,255,255,0.85)" filter="url(#subGlow)"
+        letter-spacing="0.5px" dominant-baseline="middle">
+    Curated Ecosystem of Live Streaming, WebRTC, Media Servers &amp; Video Infrastructure
+  </text>
+  
+  <!-- Tech tags row -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">
+    <text x="420" y="255" fill="#00d4ff" opacity="0.9">🎥 Live Streaming</text>
+    <text x="600" y="255" fill="#ff6b6b" opacity="0.9">⚡ WebRTC / Ultra-Low Latency</text>
+    <text x="820" y="255" fill="#ffd93d" opacity="0.9">📦 RTMP • SRT • HLS • DASH</text>
+    <text x="1000" y="255" fill="#00d4ff" opacity="0.9">☁️ SaaS + Open Source</text>
+  </g>
+  
+  <!-- Bottom subtle line -->
+  <line x1="200" y1="280" x2="1000" y2="280" stroke="url(#accentGradient)" stroke-width="0.5" opacity="0.4" />
+</svg>
