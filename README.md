@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Streaming-Media-Server/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Streaming-Media-Server?style=flat-square&logo=github&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Streaming-Media-Server/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Streaming-Media-Server?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Streaming-Media-Server/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Streaming-Media-Server?style=flat-square&logo=github&color=9cf" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Streaming-Media-Server/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Streaming-Media-Server?style=flat-square&logo=github&color=red" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Streaming-Media-Server/pulls"><img src="https://img.shields.io/github/issues-pr/ishandutta2007/Awesome-Streaming-Media-Server?style=flat-square&logo=github&color=green" alt="GitHub PRs" /></a>
@@ -43,9 +43,9 @@ The **global video streaming infrastructure market** is estimated at **$30–40B
 
 ## 🌟 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Star badges link to each repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.*
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|:-------:|-------------|
 | **[OBS Studio](https://github.com/obsproject/obs-studio)** [![Stars](https://img.shields.io/github/stars/obsproject/obs-studio?style=social&color=white)](https://github.com/obsproject/obs-studio/stargazers) | 80,666 | Industry-standard software for live video recording, scene compositing, and RTMP/SRT/WHIP streaming to media servers |
 | **[FFmpeg](https://github.com/FFmpeg/FFmpeg)** [![Stars](https://img.shields.io/github/stars/FFmpeg/FFmpeg?style=social&color=white)](https://github.com/FFmpeg/FFmpeg/stargazers) | 69,069 | Foundational multimedia framework for decoding, encoding, transcoding, muxing, filtering, and streaming virtually every audio/video format |
